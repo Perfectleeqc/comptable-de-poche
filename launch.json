@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "comptable-de-poche",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["serve", "-l", "3456", "C:\\Users\\Janie-Lee\\OneDrive - GESTION COMPLICE\\Claude\\comptable-de-poche"],
+      "port": 3456
+    }
+  ]
+}

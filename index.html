@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>comptable de poche — votre comptable autonome, au Québec</title>
+  <meta name="description" content="Posez vos questions comptables comme à votre comptable. Réponses claires, sources vérifiables, pour travailleurs autonomes du Québec.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Averia+Libre:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Prompt:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============================
+     VUE LANDING
+     ============================ -->
+<div id="landing" class="view">
+
+  <!-- Nav -->
+  <header class="nav">
+    <span class="wordmark">comptable de poche</span>
+    <nav class="nav-links">
+      <button class="btn btn-ghost btn-sm" onclick="showChat()">Essayer gratuitement →</button>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-eyebrow">pour travailleurs autonomes · Québec · 2025</div>
+      <h1 class="hero-title">comptable<br>de poche</h1>
+      <p class="hero-tagline">
+        Posez votre question<br>comme à votre comptable.
+      </p>
+      <button class="btn btn-primary btn-lg" onclick="showChat()">
+        Poser ma question <span>→</span>
+      </button>
+    </div>
+    <div class="hero-decoration">
+      <span class="star-deco">✱</span>
+    </div>
+  </section>
+
+  <!-- Demo section -->
+  <section class="demo-section">
+    <div class="demo-header">
+      <span class="section-eyebrow">Comment ça marche</span>
+      <h2 class="section-title">Une question, une vraie réponse.</h2>
+    </div>
+
+    <div class="demo-conversation">
+
+      <div class="demo-row demo-user-row">
+        <div class="demo-label-wrap">
+          <span class="demo-label">Vous demandez</span>
+        </div>
+        <div class="bubble bubble-user">
+          Mon café du matin, c'est déductible ?
+        </div>
+      </div>
+
+      <div class="demo-row demo-agent-row">
+        <div class="demo-label-wrap">
+          <span class="demo-label">Le comptable répond</span>
+        </div>
+        <div class="bubble bubble-agent">
+          <p>En général, <strong>non</strong>. Le café seul à la maison, c'est une dépense personnelle.</p>
+          <p>Par contre, si vous recevez un client au café et vous payez pour deux :</p>
+          <p><span class="inline-chip">Repas et représentation → 50% déductible</span></p>
+          <p>Gardez votre facture et notez le nom du client + le sujet discuté — ça vous protège lors d'une vérification.</p>
+          <div class="bubble-source">
+            · ARC, Guide T4002 — Repas et frais de représentation<br>
+            · Revenu Québec — Dépenses déductibles TP-80
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Topics section -->
+  <section class="topics-section">
+    <div class="topics-inner">
+      <span class="section-eyebrow" style="color: var(--salt-ice); opacity: 0.7;">Ce qu'on couvre</span>
+      <h2 class="section-title" style="color: var(--salt-ice);">Tout ce qu'un travailleur<br>autonome doit savoir.</h2>
+
+      <div class="topics-grid">
+        <div class="topic-card">
+          <i data-lucide="receipt" class="topic-icon"></i>
+          <span>Dépenses déductibles</span>
+        </div>
+        <div class="topic-card">
+          <i data-lucide="calculator" class="topic-icon"></i>
+          <span>TPS / TVQ</span>
+        </div>
+        <div class="topic-card">
+          <i data-lucide="home" class="topic-icon"></i>
+          <span>Bureau à domicile</span>
+        </div>
+        <div class="topic-card">
+          <i data-lucide="car" class="topic-icon"></i>
+          <span>Frais de véhicule</span>
+        </div>
+        <div class="topic-card">
+          <i data-lucide="calendar" class="topic-icon"></i>
+          <span>Acomptes provisionnels</span>
+        </div>
+        <div class="topic-card">
+          <i data-lucide="piggy-bank" class="topic-icon"></i>
+          <span>REER · retraite</span>
+        </div>
+        <div class="topic-card">
+          <i data-lucide="file-text" class="topic-icon"></i>
+          <span>Déclarations fiscales</span>
+        </div>
+        <div class="topic-card">
+          <i data-lucide="graduation-cap" class="topic-icon"></i>
+          <span>Formation professionnelle</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA section -->
+  <section class="cta-section">
+    <span class="star-cta">✱</span>
+    <h2 class="cta-title">Prêt à poser votre première question ?</h2>
+    <p class="cta-sub">Gratuit, sans inscription, réponse en secondes.</p>
+    <button class="btn btn-primary btn-xl" onclick="showChat()">Commencer →</button>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <span class="wordmark" style="font-size:18px; opacity:0.8;">comptable de poche</span>
+    <p class="footer-disclaimer">
+      Les informations fournies sont à titre informatif seulement et ne constituent pas un avis fiscal officiel.
+      Pour des situations complexes, consultez un comptable agréé (CPA).
+    </p>
+    <p class="footer-copy">© 2025 Comptable de poche · Québec · Canada</p>
+  </footer>
+
+</div>
+<!-- / #landing -->
+
+
+<!-- ============================
+     VUE CHAT
+     ============================ -->
+<div id="chat" class="view hidden">
+
+  <!-- Nav chat -->
+  <nav class="chat-nav">
+    <button class="btn btn-ghost btn-sm" onclick="showLanding()" aria-label="Retour">
+      <i data-lucide="arrow-left" style="width:16px;height:16px;stroke-width:2.25;"></i>
+    </button>
+
+    <span class="wordmark wordmark-sm">comptable de poche</span>
+
+    <button class="btn btn-ghost btn-sm" onclick="newConversation()">
+      <i data-lucide="plus" style="width:16px;height:16px;stroke-width:2.25;"></i>
+      <span class="nav-label-hide">Nouvelle conversation</span>
+    </button>
+  </nav>
+
+  <!-- Zone de chat -->
+  <div class="chat-area" id="chatArea">
+
+    <!-- Message de bienvenue -->
+    <div class="chat-welcome" id="chatWelcome">
+      <div class="welcome-star">✱</div>
+      <h2>Salut. Qu'est-ce que tu veux savoir aujourd'hui ?</h2>
+      <p>Pose ta question comme à ton comptable — j'explique, je cite mes sources.</p>
+      <p class="welcome-credit">comptable de poche · créé par <strong>Janie-Lee Grenier</strong> de chez <strong>Gestion Complice</strong></p>
+
+      <div class="quick-questions">
+        <button class="quick-q" onclick="quickAsk('Mon téléphone cellulaire, c\'est déductible ?')">Mon cellulaire, c'est déductible ?</button>
+        <button class="quick-q" onclick="quickAsk('Quand est-ce que je dois m\'inscrire à la TPS/TVQ ?')">Quand s'inscrire à la TPS/TVQ ?</button>
+        <button class="quick-q" onclick="quickAsk('Est-ce que mon bureau à domicile est déductible ?')">Bureau à domicile déductible ?</button>
+        <button class="quick-q" onclick="quickAsk('Mes repas avec des clients, c\'est déductible à combien ?')">Repas avec clients ?</button>
+      </div>
+    </div>
+
+    <!-- Messages -->
+    <div id="messages"></div>
+
+  </div>
+  <!-- / .chat-area -->
+
+  <!-- Composer -->
+  <div class="composer">
+    <div class="composer-inner">
+      <textarea
+        id="questionInput"
+        placeholder="Ex : Mon téléphone cellulaire, c'est déductible ?"
+        rows="1"
+        onkeydown="handleKey(event)"
+        oninput="autoResize(this)"
+        aria-label="Votre question"
+      ></textarea>
+      <button class="btn btn-primary btn-icon" onclick="sendMessage()" id="sendBtn" aria-label="Envoyer">
+        <i data-lucide="arrow-right" style="width:18px;height:18px;stroke-width:2.25;"></i>
+      </button>
+    </div>
+    <div class="composer-hint">Entrée pour envoyer · Maj+Entrée pour une nouvelle ligne · Fiscalité Québec 2024–2025</div>
+  </div>
+
+</div>
+<!-- / #chat -->
+
+<script src="app.js"></script>
+</body>
+</html>
