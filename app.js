@@ -4,7 +4,7 @@
    Mode démo : base de connaissances locale (fallback)
    ============================================================ */
 
-const API_URL = "http://localhost:5001/api/question";
+const API_URL = "const API_URL = "https://comptable-de-poche.onrender.com/api/question";";
 
 const KB = [
   {
